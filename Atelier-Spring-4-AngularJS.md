@@ -14,6 +14,13 @@
     <name>Webapp with Spring and AngularJS</name>
 `</project>`
 
+* Compiler + Encoding :
+
+`<properties>`
+        `<maven.compiler.source>1.8</maven.compiler.source>`
+        `<maven.compiler.target>1.8</maven.compiler.target>`
+        `<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>`
+`</properties>`
 
 * Spring IO : brings together the core Spring APIs into a cohesive platform for modern applications. It provides versions of numerous projects in the Spring portfolio along with their dependencies that are tested and known to work together. (voir http://docs.spring.io/platform/docs/1.1.1.RELEASE/reference/htmlsingle/)
 
