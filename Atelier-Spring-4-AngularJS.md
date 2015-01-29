@@ -38,6 +38,7 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+
 ### Step 3 : Log
 * Ajouter la dépendance vers logback et le bridge depuis JCL
 * Ajouter dans le dossier src/main/resources un fichier logback.xml
