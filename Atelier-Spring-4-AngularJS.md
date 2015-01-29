@@ -1,4 +1,4 @@
-# Partie 1 - Spring 4
+## Partie 1 - Spring 4
 
 ### Step 1 : nouveau projet Maven
 * Créer un nouveau projet avec uniquement un pom.xml au rempli au minimum
